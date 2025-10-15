@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+</head>
+<body>
+    Enter name: <input type="text" name="fname"  id="nam"><br><br>
+    Enter date:<input type="date" name="lname"  id="dat"><br><br>
+    <button id="btn">Submit</button>
+    <ul id="list"></ul>
+    <script>
+        const input1=document.getElementById("nam");
+        const input2=document.getElementById("dat");
+        const but=document.getElementById("btn");
+        const ull=document.getElementById("list");
+
+        but.addEventListener("click",function(){
+            let li1=document.createElement("li");
+            let li2=document.createElement("li");
+
+            li1.textContent=input1.value;
+            li2.textContent=input2.value;
+
+            list.appendChild(li1);
+            list.appendChild(li2);
+
+            input1.value="";
+            input2.value="";
+        });
+    </script>
+</body>
+</html>
